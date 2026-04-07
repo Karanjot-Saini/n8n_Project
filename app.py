@@ -87,19 +87,13 @@ st.set_page_config(
 )
 
 # ---------------- CUSTOM CSS ----------------
+
 st.markdown("""
 <style>
-body {
-    background-color: #0e1117;
+[data-testid="stAppViewContainer"] {
+    background-color: inherit;
 }
-.stApp {
-    background-color: #0e1117;
-    color: white;
-}
-.chat-container {
-    max-width: 800px;
-    margin: auto;
-}
+
 .stChatMessage {
     border-radius: 12px;
     padding: 10px;
